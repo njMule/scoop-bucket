@@ -1,6 +1,6 @@
 param(
     # overwrite upstream param
-    [String]$upstream = "njMule/scoop-bucket:main"
+    [String]$upstream = "njMule/scoop-bucket:master"
 )
 
 if (!$env:SCOOP_HOME) { $env:SCOOP_HOME = Convert-Path (scoop prefix scoop) }
